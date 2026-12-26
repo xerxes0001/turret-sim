@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.model-swarm/
+*.tsbuildinfo
+.DS_Store
+*.log

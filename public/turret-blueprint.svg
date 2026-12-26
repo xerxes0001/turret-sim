@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" role="img" aria-labelledby="bpTitle bpDesc">
+  <title id="bpTitle">General Arrangement &amp; Envelope — Camera-Guided Nerf Turret MK-I (Inert Prop)</title>
+  <desc id="bpDesc">Dimensioned engineering drawing GA-01 with front elevation, right-side elevation and plan view, overall height 745 mm, pan axis 425 mm, tilt axis 605 mm, lens height 735 mm, yoke width 290 mm, footprint 800 mm, pan range ±80 degrees, tilt range −20 to +35 degrees, bill of materials, key dimensions, title block and inert-prop notice. No firing mechanism, no projectiles, no laser emission.</desc>
+  <defs>
+    <pattern id="gridMinor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="rgba(69,220,255,0.045)" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridMajor" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#gridMinor)"/>
+      <path d="M100 0H0V100" fill="none" stroke="rgba(69,220,255,0.085)" stroke-width="1"/>
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#45dcff"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#ffb454"/>
+    </marker>
+    <marker id="dotCyan" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="3" fill="#45dcff"/>
+    </marker>
+    <style>
+      .txt { font-family: "DejaVu Sans", "Segoe UI", Arial, sans-serif; fill: #dbe9f4; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+      .viewtitle { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 1.6px; fill: #7fd4f0; }
+      .viewsub { font-family: "DejaVu Sans Mono", monospace; font-size: 9px; fill: #6a8ba5; letter-spacing: 1px; }
+      .dim { stroke: #45dcff; stroke-width: 1.1; fill: none; marker-start: url(#arrCyan); marker-end: url(#arrCyan); }
+      .ext { stroke: rgba(69,220,255,0.34); stroke-width: 0.9; fill: none; }
+      .dimtxt { font-family: "DejaVu Sans Mono", monospace; font-size: 11.5px; font-weight: 700; fill: #9fe8fa; }
+      .dimtxt-amber { font-family: "DejaVu Sans Mono", monospace; font-size: 11px; font-weight: 700; fill: #ffcd8a; }
+      .ann { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #a9d8ec; }
+      .ann-sub { font-family: "DejaVu Sans Mono", monospace; font-size: 8.2px; fill: #6f93ab; }
+      .ann-amber { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #ffcd8a; }
+      .ann-amber-sub { font-family: "DejaVu Sans Mono", monospace; font-size: 8.2px; fill: #c39a65; }
+      .leader { stroke: #6f9bb8; stroke-width: 0.9; fill: none; }
+      .leader-amber { stroke: #c99455; stroke-width: 0.9; fill: none; }
+      .outline { stroke: #9fc4de; stroke-width: 1.5; fill: #22384a; }
+      .outline2 { stroke: #8fb8d4; stroke-width: 1.3; fill: #1a2c3b; }
+      .steel { stroke: #b5d3e8; stroke-width: 1.4; fill: #35556d; }
+      .amber-part { stroke: #ffb454; stroke-width: 1.4; fill: #3a2f1d; }
+      .prop { stroke: #c6d4e0; stroke-width: 1.4; fill: #2a323d; }
+      .prop-dark { stroke: #9aa9b7; stroke-width: 1.2; fill: #222931; }
+      .cam { stroke: #7fd4f0; stroke-width: 1.4; fill: #1c3345; }
+      .box { stroke: #a9b38d; stroke-width: 1.4; fill: #2c3623; }
+      .center { stroke: rgba(69,220,255,0.28); stroke-width: 0.9; stroke-dasharray: 14 4 2 4; fill: none; }
+      .ground { stroke: #5f86a3; stroke-width: 1.8; fill: none; }
+      .hatch { stroke: rgba(120,160,190,0.3); stroke-width: 0.8; fill: none; }
+      .panelbg { fill: #0c161f; stroke: rgba(137,177,209,0.28); stroke-width: 1; }
+      .hdrbar { fill: rgba(69,220,255,0.08); stroke: rgba(137,177,209,0.24); stroke-width: 1; }
+      .rowline { stroke: rgba(137,177,209,0.11); stroke-width: 0.7; }
+      .tinyhdr { font-family: "DejaVu Sans Mono", monospace; font-size: 8px; font-weight: 700; letter-spacing: 0.8px; fill: #7f9cb2; }
+      .celllbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 8px; font-weight: 700; letter-spacing: 0.7px; fill: #6f8ea6; }
+      .cellval { font-family: "DejaVu Sans Mono", monospace; font-size: 11px; font-weight: 700; fill: #d9ecf8; }
+    </style>
+  </defs>
+
+  <!-- ================= sheet background & grid ================= -->
+  <rect x="0" y="0" width="1600" height="1100" fill="#080f16"/>
+  <rect x="16" y="16" width="1568" height="1068" fill="#0b131b" stroke="#4a6d88" stroke-width="2"/>
+  <rect x="16" y="70" width="1190" height="934" fill="url(#gridMajor)" opacity="0.9"/>
+  <g stroke="rgba(137,177,209,0.35)" stroke-width="1">
+    <line x1="16" y1="70" x2="1584" y2="70"/>
+    <line x1="1206" y1="70" x2="1206" y2="1004"/>
+    <line x1="16" y1="1004" x2="1584" y2="1004"/>
+  </g>
+  <!-- zone ticks / border letters -->
+  <g class="mono" font-size="8.5" fill="#567890">
+    <text x="24" y="86">A</text><text x="24" y="318">B</text><text x="24" y="550">C</text><text x="24" y="782">D</text><text x="24" y="994">E</text>
+    <text x="300" y="30" text-anchor="middle">1</text><text x="600" y="30" text-anchor="middle">2</text><text x="900" y="30" text-anchor="middle">3</text><text x="1200" y="30" text-anchor="middle">4</text><text x="1420" y="30" text-anchor="middle">5</text>
+  </g>
+
+  <!-- ================= header ================= -->
+  <rect x="16" y="16" width="1568" height="54" fill="#0e1a25"/>
+  <g transform="translate(42,43)">
+    <circle r="14" fill="none" stroke="#ffb454" stroke-width="1.6"/>
+    <circle r="6" fill="none" stroke="#45dcff" stroke-width="1.3"/>
+    <line x1="-20" y1="0" x2="-8" y2="0" stroke="#ffb454" stroke-width="1.4"/>
+    <line x1="8" y1="0" x2="20" y2="0" stroke="#ffb454" stroke-width="1.4"/>
+    <line x1="0" y1="-20" x2="0" y2="-8" stroke="#ffb454" stroke-width="1.4"/>
+    <line x1="0" y1="8" x2="0" y2="20" stroke="#ffb454" stroke-width="1.4"/>
+  </g>
+  <text x="74" y="47" class="txt" font-size="21" font-weight="800" letter-spacing="2">GENERAL ARRANGEMENT &amp; ENVELOPE — CAMERA-GUIDED TURRET MK-I</text>
+  <text x="1568" y="38" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#9fc4de">DWG GA-01 · REV A · SHEET 1 OF 1</text>
+  <text x="1568" y="56" text-anchor="end" class="mono" font-size="10" fill="#6a8ba5">UNITS: mm · SCALE 1:8 @ A3 · 3RD ANGLE PROJECTION</text>
+
+  <!-- ================= FRONT ELEVATION ================= -->
+  <g id="front-elevation">
+    <text x="40" y="96" class="viewtitle">FRONT ELEVATION</text>
+    <text x="40" y="111" class="viewsub">LOOKING AFT · (+X RIGHT, +Y UP) · SCALE 1:8</text>
+
+    <!-- centerline & ground -->
+    <line x1="300" y1="160" x2="300" y2="580" class="center"/>
+    <line x1="36" y1="560" x2="610" y2="560" class="ground"/>
+    <g class="hatch">
+      <line x1="46" y1="560" x2="38" y2="568"/><line x1="66" y1="560" x2="58" y2="568"/><line x1="86" y1="560" x2="78" y2="568"/><line x1="106" y1="560" x2="98" y2="568"/><line x1="126" y1="560" x2="118" y2="568"/><line x1="146" y1="560" x2="138" y2="568"/><line x1="166" y1="560" x2="158" y2="568"/><line x1="186" y1="560" x2="178" y2="568"/><line x1="206" y1="560" x2="198" y2="568"/><line x1="226" y1="560" x2="218" y2="568"/><line x1="246" y1="560" x2="238" y2="568"/><line x1="266" y1="560" x2="258" y2="568"/><line x1="286" y1="560" x2="278" y2="568"/><line x1="306" y1="560" x2="298" y2="568"/><line x1="326" y1="560" x2="318" y2="568"/><line x1="346" y1="560" x2="338" y2="568"/><line x1="366" y1="560" x2="358" y2="568"/><line x1="386" y1="560" x2="378" y2="568"/><line x1="406" y1="560" x2="398" y2="568"/><line x1="426" y1="560" x2="418" y2="568"/><line x1="446" y1="560" x2="438" y2="568"/><line x1="466" y1="560" x2="458" y2="568"/><line x1="486" y1="560" x2="478" y2="568"/><line x1="506" y1="560" x2="498" y2="568"/><line x1="526" y1="560" x2="518" y2="568"/><line x1="546" y1="560" x2="538" y2="568"/><line x1="566" y1="560" x2="558" y2="568"/><line x1="586" y1="560" x2="578" y2="568"/>
+    </g>
+
+    <!-- tripod base (Ø800 footprint, 425 pan axis) -->
+    <line x1="300" y1="430" x2="300" y2="550" stroke="#5d819b" stroke-width="6" stroke-dasharray="8 5" opacity="0.7"/>
+    <polygon points="294,426 112,548 118,556 300,438" class="outline"/>
+    <polygon points="306,426 488,548 482,556 300,438" class="outline"/>
+    <rect x="92" y="550" width="22" height="8" rx="2" class="steel"/>
+    <rect x="486" y="550" width="22" height="8" rx="2" class="steel"/>
+    <rect x="288" y="550" width="24" height="8" rx="2" fill="none" stroke="#5d819b" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <circle cx="300" cy="432" r="12" class="steel"/>
+    <circle cx="300" cy="432" r="4" fill="#9fc4de"/>
+    <!-- column + pedestal + pan turntable -->
+    <rect x="288" y="382" width="24" height="44" class="outline2"/>
+    <polygon points="274,357 326,357 318,382 282,382" class="outline"/>
+    <rect x="270" y="351" width="60" height="7" rx="2" class="steel"/>
+    <rect x="258" y="343" width="84" height="9" rx="3" class="steel"/>
+    <!-- pan servo under turntable -->
+    <rect x="306" y="352" width="26" height="27" rx="3" class="amber-part"/>
+    <text x="319" y="369" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#ffcf8f">ID 1</text>
+
+    <!-- U-yoke (290 wide) -->
+    <rect x="227.5" y="257.5" width="11" height="78" rx="2" class="outline"/>
+    <rect x="361.5" y="257.5" width="11" height="78" rx="2" class="outline"/>
+    <rect x="227.5" y="323" width="145" height="12" rx="2" class="outline"/>
+    <rect x="276" y="335" width="48" height="9" rx="1.5" class="outline2"/>
+    <!-- trunnion axle -->
+    <rect x="200" y="254.5" width="200" height="6" rx="3" class="steel"/>
+    <circle cx="233" cy="257.5" r="9" fill="#2b4356" stroke="#b5d3e8" stroke-width="1.3"/>
+    <circle cx="367" cy="257.5" r="9" fill="#2b4356" stroke="#b5d3e8" stroke-width="1.3"/>
+    <!-- tilt servo on right arm (ID 2) -->
+    <rect x="373" y="242" width="15" height="29" rx="2.5" class="amber-part"/>
+    <circle cx="380.5" cy="257.5" r="4" fill="#513f25" stroke="#ffb454" stroke-width="1.1"/>
+    <text x="380.5" y="279" text-anchor="middle" class="mono" font-size="7.5" fill="#ffcf8f">ID2</text>
+
+    <!-- tilt cradle: hangers, tray, quick-release post/clamp -->
+    <rect x="247" y="276" width="6" height="48" rx="1.5" class="outline2"/>
+    <rect x="347" y="276" width="6" height="48" rx="1.5" class="outline2"/>
+    <rect x="235" y="296" width="130" height="6" rx="2" class="steel"/>
+    <rect x="294" y="252" width="12" height="44" class="steel"/>
+    <rect x="284" y="247" width="32" height="10" rx="2" class="steel"/>
+    <rect x="288" y="244" width="24" height="3.5" rx="1" fill="#ffb454" opacity="0.85"/>
+
+    <!-- inert pistol prop (front profile) -->
+    <rect x="286" y="214" width="28" height="32" rx="4" class="prop"/>
+    <rect x="288" y="210" width="24" height="6" rx="1.5" class="prop-dark"/>
+    <circle cx="300" cy="232" r="6.2" fill="#10161d" stroke="#b5c4d1" stroke-width="1.4"/>
+    <circle cx="300" cy="232" r="2.2" fill="none" stroke="rgba(180,200,215,0.5)" stroke-width="1"/>
+    <rect x="286" y="235" width="28" height="3" fill="#ffb454" opacity="0.55"/>
+
+    <!-- camera (lens height 735) -->
+    <rect x="290" y="205" width="20" height="6" rx="1" class="steel"/>
+    <rect x="281" y="178" width="38" height="27" rx="4" class="cam"/>
+    <circle cx="300" cy="192.5" r="10.5" fill="#0c1620" stroke="#7fd4f0" stroke-width="1.8"/>
+    <circle cx="300" cy="192.5" r="6" fill="none" stroke="#45dcff" stroke-width="1.2"/>
+    <circle cx="300" cy="192.5" r="2.2" fill="#45dcff" opacity="0.7"/>
+
+    <!-- electronics enclosure (bus hub, IP65) -->
+    <rect x="222" y="321" width="10" height="7" fill="#7c96a8" stroke="#c6d4e0" stroke-width="0.8"/>
+    <rect x="162" y="270" width="60" height="80" rx="6" class="box"/>
+    <rect x="167" y="275" width="50" height="70" rx="3.5" fill="none" stroke="rgba(190,205,160,0.4)" stroke-width="1"/>
+    <rect x="216" y="288" width="7" height="10" rx="1" fill="#ffb454" opacity="0.8"/>
+    <rect x="216" y="322" width="7" height="10" rx="1" fill="#ffb454" opacity="0.8"/>
+    <rect x="176" y="350" width="8" height="7" rx="1" fill="#121a15" stroke="#a9b38d" stroke-width="0.9"/>
+    <rect x="196" y="350" width="8" height="7" rx="1" fill="#121a15" stroke="#a9b38d" stroke-width="0.9"/>
+    <text x="192" y="301" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#d7e1c4">BUS HUB</text>
+    <text x="192" y="313" text-anchor="middle" class="mono" font-size="7.5" fill="#9faf8f">IP65</text>
+    <text x="192" y="325" text-anchor="middle" class="mono" font-size="7" fill="#9faf8f">5V DIST</text>
+
+    <!-- annotations (left margin) -->
+    <polyline points="138,176 236,176 280,187" class="leader"/>
+    <circle cx="280" cy="187" r="2.2" fill="#7fd4f0"/>
+    <text x="38" y="172" class="ann">CAMERA · 1080p</text>
+    <text x="38" y="185" class="ann-sub">ALT: WEBCAM 78° HFOV</text>
+
+    <polyline points="148,226 226,230 285,230" class="leader-amber"/>
+    <circle cx="285" cy="230" r="2.2" fill="#ffb454"/>
+    <text x="38" y="222" class="ann-amber">INERT PROP</text>
+    <text x="38" y="235" class="ann-amber-sub">FIXED TRIGGER · NO FIRE</text>
+
+    <polyline points="148,264 156,270" class="leader"/>
+    <text x="38" y="258" class="ann">ELECTRONICS</text>
+    <text x="38" y="271" class="ann-sub">IP65 · ENCLOSURE</text>
+
+    <polyline points="394,254 389,251" class="leader"/>
+    <text x="400" y="252" class="ann-amber">TILT SERVO</text>
+    <text x="400" y="265" class="ann-amber-sub">ID 2 · STS3215</text>
+
+    <polyline points="394,308 365,300" class="leader"/>
+    <text x="400" y="306" class="ann">TILT CRADLE</text>
+    <text x="400" y="319" class="ann-sub">QUICK-RELEASE CLAMP</text>
+
+    <polyline points="394,366 334,365" class="leader"/>
+    <text x="400" y="364" class="ann-amber">PAN SERVO</text>
+    <text x="400" y="377" class="ann-amber-sub">ID 1 · STS3215</text>
+
+    <polyline points="170,392 236,360 245,337" class="leader"/>
+    <text x="40" y="395" class="ann">U-YOKE · 290 WIDE</text>
+    <text x="40" y="408" class="ann-sub">3 FRAME VARIANTS · SAME INTERFACE</text>
+
+    <!-- height dimensions (right of front view) -->
+    <g>
+      <line x1="319" y1="187.5" x2="546" y2="187.5" class="ext"/>
+      <line x1="381" y1="257.5" x2="574" y2="257.5" class="ext"/>
+      <line x1="342" y1="347.5" x2="602" y2="347.5" class="ext"/>
+      <line x1="310" y1="192.5" x2="518" y2="192.5" class="ext"/>
+      <line x1="606" y1="560" x2="518" y2="560" class="ext"/>
+      <line x1="272" y1="187.5" x2="286" y2="187.5" class="ext"/>
+
+      <line x1="514" y1="194.5" x2="514" y2="556" class="dim"/>
+      <text x="506" y="378" class="dimtxt" text-anchor="middle" transform="rotate(-90 506 378)">735 LENS</text>
+
+      <line x1="542" y1="189.5" x2="542" y2="556" class="dim"/>
+      <text x="534" y="374" class="dimtxt" text-anchor="middle" transform="rotate(-90 534 374)">745 OVERALL</text>
+
+      <line x1="570" y1="259.5" x2="570" y2="556" class="dim"/>
+      <text x="562" y="410" class="dimtxt" text-anchor="middle" transform="rotate(-90 562 410)">605 TILT AXIS</text>
+
+      <line x1="598" y1="349.5" x2="598" y2="556" class="dim"/>
+      <text x="590" y="455" class="dimtxt" text-anchor="middle" transform="rotate(-90 590 455)">425 PAN AXIS</text>
+    </g>
+
+    <!-- footprint dimension -->
+    <line x1="100" y1="558" x2="100" y2="604" class="ext"/>
+    <line x1="500" y1="558" x2="500" y2="604" class="ext"/>
+    <line x1="104" y1="594" x2="496" y2="594" class="dim"/>
+    <text x="300" y="615" text-anchor="middle" class="dimtxt">Ø800 FOOTPRINT</text>
+    <text x="300" y="629" text-anchor="middle" class="viewsub">TRIPOD BASE · 3 × LEVELLING FEET · PAN AXIS 425 ABOVE GROUND</text>
+  </g>
+
+  <!-- ================= RIGHT-SIDE ELEVATION ================= -->
+  <g id="side-elevation">
+    <text x="632" y="96" class="viewtitle">RIGHT-SIDE ELEVATION</text>
+    <text x="632" y="111" class="viewsub">LOOKING INBOARD FROM +X · (+Z MUZZLE RIGHT, +Y UP) · SCALE 1:8</text>
+
+    <line x1="890" y1="152" x2="890" y2="580" class="center"/>
+    <line x1="628" y1="560" x2="1200" y2="560" class="ground"/>
+    <g class="hatch">
+      <line x1="638" y1="560" x2="630" y2="568"/><line x1="658" y1="560" x2="650" y2="568"/><line x1="678" y1="560" x2="670" y2="568"/><line x1="698" y1="560" x2="690" y2="568"/><line x1="718" y1="560" x2="710" y2="568"/><line x1="738" y1="560" x2="730" y2="568"/><line x1="758" y1="560" x2="750" y2="568"/><line x1="778" y1="560" x2="770" y2="568"/><line x1="798" y1="560" x2="790" y2="568"/><line x1="818" y1="560" x2="810" y2="568"/><line x1="838" y1="560" x2="830" y2="568"/><line x1="858" y1="560" x2="850" y2="568"/><line x1="878" y1="560" x2="870" y2="568"/><line x1="898" y1="560" x2="890" y2="568"/><line x1="918" y1="560" x2="910" y2="568"/><line x1="938" y1="560" x2="930" y2="568"/><line x1="958" y1="560" x2="950" y2="568"/><line x1="978" y1="560" x2="970" y2="568"/><line x1="998" y1="560" x2="990" y2="568"/><line x1="1018" y1="560" x2="1010" y2="568"/><line x1="1038" y1="560" x2="1030" y2="568"/><line x1="1058" y1="560" x2="1050" y2="568"/><line x1="1078" y1="560" x2="1070" y2="568"/><line x1="1098" y1="560" x2="1090" y2="568"/><line x1="1118" y1="560" x2="1110" y2="568"/><line x1="1138" y1="560" x2="1130" y2="568"/><line x1="1158" y1="560" x2="1150" y2="568"/><line x1="1178" y1="560" x2="1170" y2="568"/><line x1="1198" y1="560" x2="1190" y2="568"/>
+    </g>
+
+    <!-- tripod base in side projection -->
+    <line x1="890" y1="430" x2="890" y2="550" stroke="#5d819b" stroke-width="6" stroke-dasharray="8 5" opacity="0.7"/>
+    <polygon points="884,426 702,548 708,556 890,438" class="outline"/>
+    <polygon points="896,426 1078,548 1072,556 890,438" class="outline"/>
+    <rect x="680" y="550" width="24" height="8" rx="2" class="steel"/>
+    <rect x="1076" y="550" width="24" height="8" rx="2" class="steel"/>
+    <rect x="878" y="550" width="24" height="8" rx="2" fill="none" stroke="#5d819b" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <circle cx="890" cy="432" r="12" class="steel"/>
+    <circle cx="890" cy="432" r="4" fill="#9fc4de"/>
+    <rect x="878" y="382" width="24" height="44" class="outline2"/>
+    <polygon points="864,357 916,357 908,382 872,382" class="outline"/>
+    <rect x="860" y="351" width="60" height="7" rx="2" class="steel"/>
+    <rect x="848" y="343" width="84" height="9" rx="3" class="steel"/>
+
+    <!-- yoke side arm + trunnion boss -->
+    <polygon points="852,343 928,343 916,284 906,268 900,252 880,252 874,268 864,284" class="outline"/>
+    <circle cx="890" cy="257.5" r="20" fill="#2f4a60" stroke="#b5d3e8" stroke-width="1.6"/>
+    <circle cx="890" cy="257.5" r="8" fill="#0e1b26" stroke="#7fd4f0" stroke-width="1.3"/>
+    <line x1="890" y1="247" x2="890" y2="268" stroke="rgba(69,220,255,0.45)" stroke-width="1"/>
+    <line x1="879" y1="257.5" x2="901" y2="257.5" stroke="rgba(69,220,255,0.45)" stroke-width="1"/>
+
+    <!-- tilt servo mounted on near arm -->
+    <rect x="896" y="242" width="34" height="31" rx="3" class="amber-part"/>
+    <circle cx="900" cy="257.5" r="8" fill="#513f25" stroke="#ffb454" stroke-width="1.2"/>
+    <circle cx="900" cy="257.5" r="2.6" fill="#ffcf8f"/>
+
+    <!-- tilt cradle hanger + tray (340 long) -->
+    <polygon points="870,268 910,268 940,300 840,300" fill="#1e3244" stroke="#6f97b3" stroke-width="1.3"/>
+    <rect x="820" y="297" width="170" height="7" rx="2" class="steel"/>
+    <rect x="832" y="303" width="14" height="3.5" rx="1" fill="#2b4356"/>
+    <rect x="876" y="303" width="14" height="3.5" rx="1" fill="#2b4356"/>
+    <rect x="920" y="303" width="14" height="3.5" rx="1" fill="#2b4356"/>
+    <rect x="962" y="303" width="14" height="3.5" rx="1" fill="#2b4356"/>
+    <!-- quick-release post + saddle + rubber pad -->
+    <rect x="906" y="250" width="16" height="47" class="steel"/>
+    <rect x="895" y="247" width="38" height="7" rx="2" class="steel"/>
+    <rect x="899" y="244" width="30" height="3.2" rx="1" fill="#ffb454" opacity="0.88"/>
+
+    <!-- inert pistol prop (side profile, fixed trigger) -->
+    <polygon points="858,228 848,232 846,248 860,248" class="prop-dark"/>
+    <rect x="858" y="226" width="86" height="14" rx="3" class="prop"/>
+    <rect x="864" y="239" width="80" height="11" rx="2" class="prop-dark"/>
+    <rect x="944" y="232" width="24" height="11" rx="2" class="prop"/>
+    <rect x="967" y="233" width="4" height="9" rx="1" fill="#10161d" stroke="#b5c4d1" stroke-width="1"/>
+    <rect x="858" y="222" width="104" height="4" rx="1" fill="#3c4654" stroke="#aebdca" stroke-width="1"/>
+    <g stroke="#8fa0b0" stroke-width="0.8">
+      <line x1="866" y1="222" x2="866" y2="226"/><line x1="874" y1="222" x2="874" y2="226"/><line x1="882" y1="222" x2="882" y2="226"/><line x1="890" y1="222" x2="890" y2="226"/><line x1="898" y1="222" x2="898" y2="226"/><line x1="906" y1="222" x2="906" y2="226"/><line x1="914" y1="222" x2="914" y2="226"/><line x1="922" y1="222" x2="922" y2="226"/><line x1="930" y1="222" x2="930" y2="226"/><line x1="938" y1="222" x2="938" y2="226"/><line x1="946" y1="222" x2="946" y2="226"/><line x1="954" y1="222" x2="954" y2="226"/>
+    </g>
+    <polygon points="874,250 888,250 880,276 865,276" class="prop-dark"/>
+    <line x1="860" y1="276" x2="884" y2="276" stroke="#9aa9b7" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 888 250 L 900 250 Q 904 260 894 261 L 889 261" fill="none" stroke="#9aa9b7" stroke-width="1.4"/>
+    <line x1="893" y1="251" x2="890" y2="258" stroke="#c6d4e0" stroke-width="1.5"/>
+    <rect x="865" y="230" width="19" height="7" rx="1.5" fill="#ffb454" opacity="0.78"/>
+    <text x="874.5" y="235.4" text-anchor="middle" class="mono" font-size="5" font-weight="700" fill="#1c1508">INERT</text>
+
+    <!-- camera on top (lens height 735) -->
+    <rect x="908" y="207" width="22" height="6" rx="1" class="steel"/>
+    <rect x="914" y="213" width="5" height="9" fill="#2f4a60" stroke="#6f97b3" stroke-width="0.7"/>
+    <rect x="924" y="213" width="5" height="9" fill="#2f4a60" stroke="#6f97b3" stroke-width="0.7"/>
+    <rect x="900" y="176" width="38" height="31" rx="4" class="cam"/>
+    <rect x="938" y="184" width="17" height="17" rx="2" fill="#142736" stroke="#7fd4f0" stroke-width="1.3"/>
+    <ellipse cx="956" cy="192.5" rx="3.4" ry="8.5" fill="#0c1620" stroke="#45dcff" stroke-width="1.5"/>
+    <circle cx="911" cy="183" r="2" fill="#45dcff" opacity="0.6"/>
+
+    <!-- tilt range arc −20° / +35° -->
+    <line x1="890" y1="257.5" x2="949" y2="216.2" stroke="rgba(255,180,84,0.38)" stroke-width="1" stroke-dasharray="4 3"/>
+    <line x1="890" y1="257.5" x2="957.7" y2="282.1" stroke="rgba(255,180,84,0.38)" stroke-width="1" stroke-dasharray="4 3"/>
+    <path d="M 949 216.2 A 72 72 0 0 1 957.7 282.1" fill="none" stroke="#ffb454" stroke-width="1.6" marker-start="url(#arrAmber)" marker-end="url(#arrAmber)"/>
+    <rect x="978" y="276" width="122" height="19" rx="4" fill="rgba(8,15,22,0.86)" stroke="rgba(255,180,84,0.34)"/>
+    <text x="1039" y="289" text-anchor="middle" class="dimtxt-amber" font-size="10">TILT −20° / +35°</text>
+
+    <!-- annotations -->
+    <polyline points="970,174 950,182 939,188" class="leader"/>
+    <circle cx="939" cy="188" r="2.2" fill="#7fd4f0"/>
+    <text x="974" y="170" class="ann">CAMERA · ZOOM 1080p</text>
+    <text x="974" y="183" class="ann-sub">LENS H 735 · ALT WEBCAM</text>
+
+    <polyline points="1010,228 952,242 930,251" class="leader"/>
+    <circle cx="930" cy="251" r="2.2" fill="#ffb454"/>
+    <text x="1014" y="226" class="ann-amber">TILT SERVO · ID 2</text>
+    <text x="1014" y="239" class="ann-amber-sub">STS3215 / HIGH-TORQUE ALT</text>
+
+    <polyline points="1012,316 990,306 930,270" class="leader"/>
+    <circle cx="930" cy="270" r="2.2" fill="#9fc4de"/>
+    <text x="1016" y="320" class="ann">QUICK-RELEASE CLAMP</text>
+    <text x="1016" y="333" class="ann-sub">SADDLE + CAM LEVER</text>
+
+    <!-- payload length 250 (inert prop) -->
+    <line x1="846" y1="228" x2="846" y2="154" class="ext"/>
+    <line x1="971" y1="232" x2="971" y2="154" class="ext"/>
+    <line x1="850" y1="160" x2="967" y2="160" stroke="#ffb454" stroke-width="1.1" fill="none" marker-start="url(#arrAmber)" marker-end="url(#arrAmber)"/>
+    <text x="908.5" y="151" text-anchor="middle" class="dimtxt-amber">250 PAYLOAD · INERT PROP</text>
+
+    <!-- cradle length 340 -->
+    <line x1="820" y1="304" x2="820" y2="327" class="ext"/>
+    <line x1="990" y1="304" x2="990" y2="327" class="ext"/>
+    <line x1="824" y1="321" x2="986" y2="321" class="dim"/>
+    <text x="905" y="315" text-anchor="middle" class="dimtxt">340 CRADLE</text>
+
+    <!-- side height dimensions -->
+    <line x1="912" y1="257.5" x2="1152" y2="257.5" class="ext"/>
+    <line x1="932" y1="347.5" x2="1178" y2="347.5" class="ext"/>
+    <line x1="1182" y1="560" x2="1144" y2="560" class="ext"/>
+    <line x1="1148" y1="259.5" x2="1148" y2="556" class="dim"/>
+    <text x="1140" y="409" class="dimtxt" text-anchor="middle" transform="rotate(-90 1140 409)">605 TILT AXIS</text>
+    <line x1="1174" y1="349.5" x2="1174" y2="556" class="dim"/>
+    <text x="1166" y="454" class="dimtxt" text-anchor="middle" transform="rotate(-90 1166 454)">425 PAN AXIS</text>
+
+    <!-- footprint dimension -->
+    <line x1="690" y1="558" x2="690" y2="604" class="ext"/>
+    <line x1="1090" y1="558" x2="1090" y2="604" class="ext"/>
+    <line x1="694" y1="594" x2="1086" y2="594" class="dim"/>
+    <text x="890" y="615" text-anchor="middle" class="dimtxt">Ø800 FOOTPRINT</text>
+    <text x="890" y="629" text-anchor="middle" class="viewsub">TRIPOD BASE · MAX SWING ENVELOPE</text>
+  </g>
+
+  <!-- ================= PLAN VIEW ================= -->
+  <g id="plan-view">
+    <text x="40" y="654" class="viewtitle">PLAN VIEW — PAN RANGE</text>
+    <text x="40" y="669" class="viewsub">LOOKING DOWN · +Z MUZZLE TO RIGHT · SCALE 1:8</text>
+
+    <line x1="300" y1="684" x2="300" y2="998" class="center"/>
+    <line x1="52" y1="845" x2="524" y2="845" class="center"/>
+
+    <!-- footprint circle Ø800 + 3 tripod legs -->
+    <circle cx="300" cy="845" r="140" fill="rgba(69,220,255,0.025)" stroke="rgba(69,220,255,0.36)" stroke-width="1.2" stroke-dasharray="10 5"/>
+    <line x1="300" y1="845" x2="300" y2="705" stroke="#8fb8d4" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="300" y1="845" x2="178.8" y2="915" stroke="#8fb8d4" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="300" y1="845" x2="421.2" y2="915" stroke="#8fb8d4" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="300" cy="705" r="8" class="steel"/>
+    <circle cx="178.8" cy="915" r="8" class="steel"/>
+    <circle cx="421.2" cy="915" r="8" class="steel"/>
+    <circle cx="300" cy="705" r="2.6" fill="#9fc4de"/>
+    <circle cx="178.8" cy="915" r="2.6" fill="#9fc4de"/>
+    <circle cx="421.2" cy="915" r="2.6" fill="#9fc4de"/>
+
+    <!-- hub / base foot / pan turntable -->
+    <circle cx="300" cy="845" r="31.5" fill="#1a2c3b" stroke="#8fb8d4" stroke-width="1.5"/>
+    <circle cx="300" cy="845" r="15.75" fill="#22384a" stroke="#6f97b3" stroke-width="1.1"/>
+    <circle cx="300" cy="845" r="27" fill="#24405a" stroke="#9fc4de" stroke-width="1.5"/>
+
+    <!-- U-yoke arms (290 wide) -->
+    <rect x="284" y="790.5" width="32" height="7.5" rx="2" class="steel"/>
+    <rect x="284" y="892" width="32" height="7.5" rx="2" class="steel"/>
+    <circle cx="288" cy="794.2" r="3" fill="#9fc4de"/>
+    <circle cx="288" cy="895.8" r="3" fill="#9fc4de"/>
+
+    <!-- inert payload + camera in plan -->
+    <rect x="262" y="839" width="12" height="12" rx="2" class="prop-dark"/>
+    <rect x="272" y="838.5" width="70" height="13" rx="3" class="prop"/>
+    <rect x="342" y="840.5" width="12" height="9" rx="2" class="prop-dark"/>
+    <rect x="352" y="841.5" width="4" height="7" rx="1" fill="#10161d" stroke="#b5c4d1" stroke-width="1"/>
+    <rect x="278" y="843" width="60" height="4" fill="#3c4654" stroke="#aebdca" stroke-width="0.7"/>
+    <rect x="302" y="835.5" width="27" height="19" rx="3" class="cam"/>
+    <circle cx="330" cy="845" r="5" fill="#0c1620" stroke="#45dcff" stroke-width="1.4"/>
+    <circle cx="330" cy="845" r="1.8" fill="#45dcff" opacity="0.7"/>
+
+    <!-- pan range ±80° -->
+    <line x1="300" y1="845" x2="319.45" y2="734.7" stroke="rgba(255,180,84,0.42)" stroke-width="1" stroke-dasharray="4 3"/>
+    <line x1="300" y1="845" x2="319.45" y2="955.3" stroke="rgba(255,180,84,0.42)" stroke-width="1" stroke-dasharray="4 3"/>
+    <path d="M 319.45 734.7 A 112 112 0 0 1 319.45 955.3" fill="none" stroke="#ffb454" stroke-width="1.7" marker-start="url(#arrAmber)" marker-end="url(#arrAmber)"/>
+    <rect x="342" y="717" width="70" height="18" rx="4" fill="rgba(8,15,22,0.86)" stroke="rgba(255,180,84,0.34)"/>
+    <text x="377" y="729.5" text-anchor="middle" class="dimtxt-amber" font-size="10">PAN ±80°</text>
+
+    <!-- plan annotations -->
+    <polyline points="352,693 328,691 304,702" class="leader"/>
+    <circle cx="304" cy="702" r="2" fill="#9fc4de"/>
+    <text x="356" y="696" class="ann">TRIPOD FOOT ×3</text>
+
+    <polyline points="352,805 338,813 331,837" class="leader"/>
+    <circle cx="331" cy="838" r="2" fill="#7fd4f0"/>
+    <text x="356" y="804" class="ann">CAMERA</text>
+    <text x="356" y="816" class="ann-sub">ON TOP · LENS H 735</text>
+
+    <polyline points="470,920 412,902 358,848" class="leader-amber"/>
+    <circle cx="358" cy="848" r="2.2" fill="#ffb454"/>
+    <text x="472" y="925" class="ann-amber">INERT PAYLOAD</text>
+    <text x="472" y="937" class="ann-amber-sub">250 mm · FIXED TRIGGER</text>
+    <text x="472" y="948" class="ann-amber-sub">NO FIRE · NO LASER</text>
+
+    <!-- plan dimensions -->
+    <line x1="66" y1="705" x2="294" y2="705" class="ext"/>
+    <line x1="66" y1="985" x2="294" y2="985" class="ext"/>
+    <line x1="72" y1="709" x2="72" y2="981" class="dim"/>
+    <text x="60" y="845" text-anchor="middle" class="dimtxt" transform="rotate(-90 60 845)">Ø800 FOOTPRINT</text>
+
+    <line x1="316" y1="794.2" x2="476" y2="794.2" class="ext"/>
+    <line x1="316" y1="895.8" x2="476" y2="895.8" class="ext"/>
+    <line x1="470" y1="798.2" x2="470" y2="891.8" class="dim"/>
+    <text x="458" y="845" text-anchor="middle" class="dimtxt" transform="rotate(-90 458 845)">290 YOKE</text>
+  </g>
+
+  <!-- ================= GENERAL NOTES ================= -->
+  <g id="general-notes">
+    <rect x="582" y="640" width="288" height="350" rx="4" class="panelbg"/>
+    <rect x="582" y="640" width="288" height="26" rx="4" class="hdrbar"/>
+    <text x="594" y="658" class="txt" font-size="11" font-weight="700" letter-spacing="1.2" fill="#9fe1f5">GENERAL NOTES</text>
+    <g font-family="DejaVu Sans, Arial, sans-serif" font-size="8.8" fill="#b7c9d8">
+      <text x="594" y="682">1. Dimensions in millimetres (mm). Scale 1:8 @ A3;</text>
+      <text x="594" y="694.2">   do not scale from print.</text>
+      <text x="594" y="706.4">2. Envelope 745 H × Ø800 footprint. Pan axis 425;</text>
+      <text x="594" y="718.6">   tilt axis 605; camera lens height 735.</text>
+      <text x="594" y="730.8">3. Pan ±80°; tilt −20°/+35° (software soft limits).</text>
+      <text x="594" y="743">   Pan rate limit 40°/s; tilt 26°/s.</text>
+      <text x="594" y="755.2" fill="#ffd9a3" font-weight="700">4. INERT PROP — fixed trigger, no firing mechanism,</text>
+      <text x="594" y="767.4" fill="#ffd9a3" font-weight="700">   no projectiles, no laser emission. Display only.</text>
+      <text x="594" y="779.6">5. Yoke 290; cradle 340; payload 250 (inert prop).</text>
+      <text x="594" y="791.8">   Frames: 2 mm Al (rec.), PETG print, 12 mm ply.</text>
+      <text x="594" y="804">6. 2× STS3215 bus servos, IDs 1/2; adapter 1 Mbps;</text>
+      <text x="594" y="816.2">   alt. high-torque 12 V bus servos + same adapter.</text>
+      <text x="594" y="828.4">7. Host: Python 3, OpenCV, YOLOv8n / HSV, PID loop</text>
+      <text x="594" y="840.6">   (Kp 0.44, Ki 0.16, Kd 0.015). Laptop / RPi 5 / Jetson.</text>
+      <text x="594" y="852.8">8. Regulated 7.4/12 V PSU or 3S LiPo; fuse, cutoff,</text>
+      <text x="594" y="865">   e-stop; fused 5 V hub; wear goggles when assembling.</text>
+      <text x="594" y="877.2">9. Static display model — remove power before service.</text>
+    </g>
+    <rect x="594" y="894" width="264" height="84" rx="5" fill="rgba(255,180,84,0.08)" stroke="rgba(255,180,84,0.42)" stroke-width="1"/>
+    <text x="604" y="912" class="txt" font-size="9.5" font-weight="800" letter-spacing="0.8" fill="#ffd08a">INERT PROP ONLY — NOT OPERATIONAL</text>
+    <text x="604" y="927" class="txt" font-size="8.6" fill="#e8cda5">No firing mechanism · no projectiles · no laser</text>
+    <text x="604" y="940" class="txt" font-size="8.6" fill="#e8cda5">emission. Trigger fixed; geometry never animated</text>
+    <text x="604" y="953" class="txt" font-size="8.6" fill="#e8cda5">to fire. Engineering study and display model only.</text>
+    <text x="604" y="968" class="mono" font-size="7.8" fill="#b99a6f">REF: black spring pistol prop + olive tripod turret</text>
+  </g>
+
+  <!-- ================= SUPPORTED VARIANTS ================= -->
+  <g id="variants">
+    <rect x="884" y="640" width="306" height="350" rx="4" class="panelbg"/>
+    <rect x="884" y="640" width="306" height="26" rx="4" class="hdrbar"/>
+    <text x="896" y="658" class="txt" font-size="11" font-weight="700" letter-spacing="1.2" fill="#9fe1f5">SUPPORTED VARIANTS — LIVE IN 3D</text>
+    <text x="896" y="680" class="tinyhdr">CATEGORY</text>
+    <text x="970" y="680" class="tinyhdr">RECOMMENDED</text>
+    <text x="1072" y="680" class="tinyhdr">ALTERNATIVES / REFERENCE</text>
+    <g font-family="DejaVu Sans, Arial, sans-serif" font-size="8.3">
+      <!-- row 1 -->
+      <text x="896" y="697" font-weight="700" fill="#d6e6f2">Camera</text>
+      <text x="970" y="697" fill="#7fe6bc">1080p USB zoom</text>
+      <text x="1072" y="697" fill="#b7c9d8">Webcam 78° HFOV</text>
+      <line x1="896" y1="711.5" x2="1178" y2="711.5" class="rowline"/>
+      <!-- row 2 -->
+      <text x="896" y="722" font-weight="700" fill="#d6e6f2">Compute</text>
+      <text x="970" y="722" fill="#7fe6bc">Laptop (Python)</text>
+      <text x="1072" y="722" fill="#b7c9d8">Raspberry Pi 5 / Jetson</text>
+      <line x1="896" y1="736.5" x2="1178" y2="736.5" class="rowline"/>
+      <!-- row 3 -->
+      <text x="896" y="747" font-weight="700" fill="#d6e6f2">Controller</text>
+      <text x="970" y="747" fill="#7fe6bc">ESP32 DevKitC</text>
+      <text x="1072" y="747" fill="#b7c9d8">Arduino Nano</text>
+      <line x1="896" y1="761.5" x2="1178" y2="761.5" class="rowline"/>
+      <!-- row 4 -->
+      <text x="896" y="772" font-weight="700" fill="#d6e6f2">Servos</text>
+      <text x="970" y="772" fill="#7fe6bc">STS3215 bus ×2</text>
+      <text x="1072" y="772" fill="#b7c9d8">High-torque bus ×2</text>
+      <text x="1072" y="782" fill="#b7c9d8">+ same adapter</text>
+      <line x1="896" y1="786.5" x2="1178" y2="786.5" class="rowline"/>
+      <!-- row 5 -->
+      <text x="896" y="797" font-weight="700" fill="#d6e6f2">Frame</text>
+      <text x="970" y="797" fill="#7fe6bc">2 mm aluminium</text>
+      <text x="1072" y="797" fill="#b7c9d8">PETG print / plywood</text>
+      <line x1="896" y1="811.5" x2="1178" y2="811.5" class="rowline"/>
+      <!-- row 6 -->
+      <text x="896" y="822" font-weight="700" fill="#d6e6f2">Mount</text>
+      <text x="970" y="822" fill="#7fe6bc">Tripod Ø800</text>
+      <text x="1072" y="822" fill="#b7c9d8">Fixed 3-leg base</text>
+      <text x="1072" y="832" fill="#b7c9d8">120° leg spacing</text>
+      <line x1="896" y1="836.5" x2="1178" y2="836.5" class="rowline"/>
+      <!-- row 7 -->
+      <text x="896" y="847" font-weight="700" fill="#d6e6f2">Power</text>
+      <text x="970" y="847" fill="#7fe6bc">Regulated PSU</text>
+      <text x="1072" y="847" fill="#b7c9d8">3S LiPo + 8 A reg</text>
+      <line x1="896" y1="861.5" x2="1178" y2="861.5" class="rowline"/>
+      <!-- row 8 -->
+      <text x="896" y="872" font-weight="700" fill="#d6e6f2">Safety</text>
+      <text x="970" y="872" fill="#7fe6bc">Fuse, cutoff, e-stop</text>
+      <text x="1072" y="872" fill="#b7c9d8">Safety goggles</text>
+      <line x1="896" y1="886.5" x2="1178" y2="886.5" class="rowline"/>
+      <!-- row 9 -->
+      <text x="896" y="897" font-weight="700" fill="#ffd9a3">Prop (inert)</text>
+      <text x="970" y="897" fill="#7fe6bc">Motorised-style</text>
+      <text x="1072" y="897" fill="#b7c9d8">Spring / photo pistol</text>
+    </g>
+    <text x="896" y="927" class="txt" font-size="8.4" fill="#9fb8ca">All variants share the 290 mm yoke interface and 340 mm cradle.</text>
+    <text x="896" y="940" class="txt" font-size="8.2" fill="#7f9cb2">Ref: supplied photos — black spring pistol + olive tripod.</text>
+    <rect x="896" y="950" width="282" height="30" rx="4" fill="rgba(255,180,84,0.08)" stroke="rgba(255,180,84,0.4)"/>
+    <text x="1037" y="962" text-anchor="middle" class="txt" font-size="8.6" font-weight="800" fill="#ffd08a">PROP VARIANTS ARE INERT</text>
+    <text x="1037" y="974" text-anchor="middle" class="txt" font-size="7.9" fill="#dcbf96">Display geometry only — no firing, no projectiles, no laser.</text>
+  </g>
+
+  <!-- ================= RIGHT COLUMN — BOM ================= -->
+  <g id="bom">
+    <rect x="1220" y="84" width="350" height="452" rx="4" class="panelbg"/>
+    <rect x="1220" y="84" width="350" height="26" rx="4" class="hdrbar"/>
+    <text x="1232" y="102" class="txt" font-size="11" font-weight="700" letter-spacing="1.2" fill="#9fe1f5">BILL OF MATERIALS — SUMMARY</text>
+    <text x="1230" y="124" class="tinyhdr">#</text>
+    <text x="1258" y="124" text-anchor="middle" class="tinyhdr">QTY</text>
+    <text x="1284" y="124" class="tinyhdr">COMPONENT / SPECIFICATION</text>
+    <line x1="1228" y1="130" x2="1562" y2="130" class="rowline"/>
+    <g font-family="DejaVu Sans, Arial, sans-serif" font-size="8.9" fill="#d3e2ee">
+      <g class="mono" fill="#7f9cb2" font-size="8.2">
+        <text x="1230" y="145">01</text><text x="1230" y="166.3">02</text><text x="1230" y="187.6">03</text><text x="1230" y="208.9">04</text><text x="1230" y="230.2">05</text><text x="1230" y="251.5">06</text><text x="1230" y="272.8">07</text><text x="1230" y="294.1">08</text><text x="1230" y="315.4">09</text><text x="1230" y="336.7">10</text><text x="1230" y="358">11</text><text x="1230" y="379.3">12</text><text x="1230" y="400.6">13</text><text x="1230" y="421.9">14</text><text x="1230" y="443.2">15</text><text x="1230" y="464.5">16</text><text x="1230" y="485.8">17</text>
+      </g>
+      <g class="mono" fill="#cfe2f0" font-size="8.4" text-anchor="middle">
+        <text x="1258" y="145">1</text><text x="1258" y="166.3">1</text><text x="1258" y="187.6">1</text><text x="1258" y="208.9">1</text><text x="1258" y="230.2">1</text><text x="1258" y="251.5">1</text><text x="1258" y="272.8">1</text><text x="1258" y="294.1">1</text><text x="1258" y="315.4">1</text><text x="1258" y="336.7">1</text><text x="1258" y="358">1</text><text x="1258" y="379.3">1</text><text x="1258" y="400.6">1</text><text x="1258" y="421.9">1</text><text x="1258" y="443.2">1</text><text x="1258" y="464.5">lot</text><text x="1258" y="485.8">lot</text>
+      </g>
+      <text x="1284" y="145">Camera — 1080p USB zoom (webcam alt.)</text>
+      <text x="1284" y="166.3">Host computer — laptop / Raspberry Pi 5 / Jetson</text>
+      <text x="1284" y="187.6">Controller — ESP32 DevKitC (Nano alt.)</text>
+      <text x="1284" y="208.9">Bus adapter — half-duplex TTL servo adapter, 1 Mbps</text>
+      <text x="1284" y="230.2">Pan servo — STS3215 serial bus, ID 1</text>
+      <text x="1284" y="251.5">Tilt servo — STS3215 serial bus, ID 2</text>
+      <text x="1284" y="272.8">U-yoke + trunnion — 2 mm Al (PETG / ply alt.)</text>
+      <text x="1284" y="294.1">Tilt cradle + quick-release clamp — 340 mm</text>
+      <text x="1284" y="315.4">Mounting base — tripod, Ø800 footprint</text>
+      <text x="1284" y="336.7">Enclosure — sealed die-cast, 130×170×110 mm</text>
+      <text x="1284" y="358" fill="#ffd9a3">Inert pistol prop — fixed trigger, no firing</text>
+      <text x="1284" y="379.3">Power — regulated 7.4/12 V PSU / 3S LiPo pack</text>
+      <text x="1284" y="400.6">Cutoff + fuse — rocker switch + 5 A glass fuse</text>
+      <text x="1284" y="421.9">E-stop — latching mushroom, NC contact</text>
+      <text x="1284" y="443.2">Safety goggles — ANSI Z87.1 / EN 166</text>
+      <text x="1284" y="464.5">Fasteners — M3/M4 SHCS, inserts, washers</text>
+      <text x="1284" y="485.8">Cabling — USB 3.0, silicone wire, JST-XH, Dupont</text>
+    </g>
+    <g class="rowline">
+      <line x1="1228" y1="151" x2="1562" y2="151"/><line x1="1228" y1="172.3" x2="1562" y2="172.3"/><line x1="1228" y1="193.6" x2="1562" y2="193.6"/><line x1="1228" y1="214.9" x2="1562" y2="214.9"/><line x1="1228" y1="236.2" x2="1562" y2="236.2"/><line x1="1228" y1="257.5" x2="1562" y2="257.5"/><line x1="1228" y1="278.8" x2="1562" y2="278.8"/><line x1="1228" y1="300.1" x2="1562" y2="300.1"/><line x1="1228" y1="321.4" x2="1562" y2="321.4"/><line x1="1228" y1="342.7" x2="1562" y2="342.7"/><line x1="1228" y1="364" x2="1562" y2="364"/><line x1="1228" y1="385.3" x2="1562" y2="385.3"/><line x1="1228" y1="406.6" x2="1562" y2="406.6"/><line x1="1228" y1="427.9" x2="1562" y2="427.9"/><line x1="1228" y1="449.2" x2="1562" y2="449.2"/><line x1="1228" y1="470.5" x2="1562" y2="470.5"/><line x1="1228" y1="491.8" x2="1562" y2="491.8"/>
+    </g>
+    <text x="1232" y="511" class="txt" font-size="8.6" font-weight="700" fill="#ffd08a">Inert prop only — no firing mechanism, no projectiles,</text>
+    <text x="1232" y="523" class="txt" font-size="8.6" fill="#e0c49b">no laser emission. Not an operational device.</text>
+  </g>
+
+  <!-- ================= RIGHT COLUMN — KEY DIMENSIONS ================= -->
+  <g id="key-dimensions">
+    <rect x="1220" y="548" width="350" height="240" rx="4" class="panelbg"/>
+    <rect x="1220" y="548" width="350" height="26" rx="4" class="hdrbar"/>
+    <text x="1232" y="566" class="txt" font-size="11" font-weight="700" letter-spacing="1.2" fill="#9fe1f5">KEY DIMENSIONS &amp; DATUMS (mm)</text>
+    <line x1="1384" y1="578" x2="1384" y2="782" class="rowline"/>
+    <g>
+      <text x="1232" y="594" class="celllbl">OVERALL HEIGHT</text><text x="1232" y="609" class="cellval">745</text>
+      <text x="1396" y="594" class="celllbl">FOOTPRINT</text><text x="1396" y="609" class="cellval">Ø800</text>
+      <line x1="1228" y1="618" x2="1562" y2="618" class="rowline"/>
+      <text x="1232" y="631" class="celllbl">PAN AXIS HEIGHT</text><text x="1232" y="646" class="cellval">425</text>
+      <text x="1396" y="631" class="celllbl">PAN TRAVEL</text><text x="1396" y="646" class="cellval">±80°</text>
+      <line x1="1228" y1="655" x2="1562" y2="655" class="rowline"/>
+      <text x="1232" y="668" class="celllbl">TILT AXIS HEIGHT</text><text x="1232" y="683" class="cellval">605</text>
+      <text x="1396" y="668" class="celllbl">TILT TRAVEL</text><text x="1396" y="683" class="cellval">−20° / +35°</text>
+      <line x1="1228" y1="692" x2="1562" y2="692" class="rowline"/>
+      <text x="1232" y="705" class="celllbl">CAMERA LENS HEIGHT</text><text x="1232" y="720" class="cellval">735</text>
+      <text x="1396" y="705" class="celllbl">YOKE WIDTH</text><text x="1396" y="720" class="cellval">290</text>
+      <line x1="1228" y1="729" x2="1562" y2="729" class="rowline"/>
+      <text x="1232" y="742" class="celllbl">PAYLOAD LENGTH (PROP)</text><text x="1232" y="757" class="cellval">250</text>
+      <text x="1396" y="742" class="celllbl">CRADLE LENGTH</text><text x="1396" y="757" class="cellval">340</text>
+      <line x1="1228" y1="765" x2="1562" y2="765" class="rowline"/>
+      <text x="1232" y="777" class="celllbl">SEAT / PEDESTAL Ø</text><text x="1232" y="788" class="cellval" font-size="10">180 / 90</text>
+      <text x="1396" y="777" class="celllbl">RATE LIMITS PAN / TILT</text><text x="1396" y="788" class="cellval" font-size="10">40 / 26 °/s</text>
+    </g>
+  </g>
+
+  <!-- ================= TITLE BLOCK ================= -->
+  <g id="title-block">
+    <rect x="1220" y="804" width="350" height="188" rx="4" class="panelbg"/>
+    <rect x="1220" y="804" width="350" height="4" fill="#ffb454" opacity="0.85"/>
+    <text x="1232" y="824" class="tinyhdr">ENGINEERING TITLE BLOCK</text>
+    <text x="1232" y="846" class="txt" font-size="14.5" font-weight="800" letter-spacing="0.6" fill="#eef6fc">CAMERA-GUIDED NERF TURRET</text>
+    <text x="1232" y="863" class="txt" font-size="11.5" font-weight="700" fill="#9fe1f5">MK-I · GENERAL ARRANGEMENT &amp; ENVELOPE</text>
+    <text x="1232" y="878" class="txt" font-size="8.4" font-weight="800" letter-spacing="0.6" fill="#ffcd8a">INERT PROP · NON-OPERATIONAL STUDY MODEL</text>
+    <line x1="1232" y1="885" x2="1558" y2="885" class="rowline"/>
+    <line x1="1390" y1="889" x2="1390" y2="986" class="rowline"/>
+    <g>
+      <text x="1232" y="896" class="tinyhdr" font-size="7">DRAWING NO.</text><text x="1232" y="905.5" class="cellval" font-size="9">GA-01</text>
+      <text x="1398" y="896" class="tinyhdr" font-size="7">REVISION</text><text x="1398" y="905.5" class="cellval" font-size="9">A</text>
+      <text x="1232" y="911.5" class="tinyhdr" font-size="7">SHEET</text><text x="1232" y="921" class="cellval" font-size="9">1 OF 1</text>
+      <text x="1398" y="911.5" class="tinyhdr" font-size="7">SCALE</text><text x="1398" y="921" class="cellval" font-size="9">1:8 @ A3</text>
+      <text x="1232" y="927" class="tinyhdr" font-size="7">UNITS / PROJECTION</text><text x="1232" y="936.5" class="cellval" font-size="9">mm · 3rd angle</text>
+      <text x="1398" y="927" class="tinyhdr" font-size="7">DATE</text><text x="1398" y="936.5" class="cellval" font-size="9">2026-12-26</text>
+      <text x="1232" y="942.5" class="tinyhdr" font-size="7">DRAWN / CHECKED</text><text x="1232" y="952" class="cellval" font-size="9">Engineering Simulator</text>
+      <text x="1398" y="942.5" class="tinyhdr" font-size="7">STATUS</text><text x="1398" y="952" class="cellval" font-size="9" fill="#ffcd8a">INERT PROP</text>
+      <text x="1232" y="958" class="tinyhdr" font-size="7">STANDARD</text><text x="1232" y="967.5" class="cellval" font-size="9">Internal study (not for operation)</text>
+      <text x="1398" y="958" class="tinyhdr" font-size="7">SHEET SIZE</text><text x="1398" y="967.5" class="cellval" font-size="9">A3 · 420 × 297</text>
+      <text x="1232" y="973.5" class="tinyhdr" font-size="7">REFERENCE</text><text x="1232" y="983" class="cellval" font-size="9">Supplied photo pair</text>
+      <text x="1398" y="973.5" class="tinyhdr" font-size="7">FILE</text><text x="1398" y="983" class="cellval" font-size="9">turret-blueprint.svg</text>
+    </g>
+  </g>
+
+  <!-- ================= INERT NOTICE FOOTER ================= -->
+  <g id="inert-footer">
+    <rect x="16" y="1004" width="1568" height="80" fill="rgba(255,180,84,0.085)"/>
+    <line x1="16" y1="1004" x2="1584" y2="1004" stroke="#ffb454" stroke-width="1.6"/>
+    <rect x="16" y="1004" width="7" height="80" fill="#ffb454"/>
+    <polygon points="52,1028 67,1055 37,1055" fill="none" stroke="#ffb454" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="52" y1="1037" x2="52" y2="1046" stroke="#ffb454" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="52" cy="1050" r="1.5" fill="#ffb454"/>
+    <text x="84" y="1033" class="txt" font-size="14.5" font-weight="800" letter-spacing="1.5" fill="#ffd08a">INERT PROP NOTICE — NON-OPERATIONAL ENGINEERING STUDY</text>
+    <text x="84" y="1054" class="txt" font-size="11.2" fill="#f0d6ae">No firing mechanism · no projectiles · no laser emission. Trigger is fixed; the prop geometry is never animated to fire.</text>
+    <text x="84" y="1072" class="txt" font-size="10" fill="#c9ad82">Static display and CAD demonstration only. Not a weapon; do not construct as an operational device. Assembly PPE: safety goggles.</text>
+    <text x="1568" y="1037" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#e8c38d">ALL DIMENSIONS IN mm</text>
+    <text x="1568" y="1053" text-anchor="end" class="mono" font-size="9.5" fill="#b99a6f">DO NOT SCALE PRINT</text>
+    <text x="1568" y="1069" text-anchor="end" class="mono" font-size="9.5" fill="#b99a6f">DWG GA-01 · REV A</text>
+  </g>
+</svg>
